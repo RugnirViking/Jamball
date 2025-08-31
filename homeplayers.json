@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Alice",
+    "isNativePitcher": false,
+
+    "batting": 2.5,
+    "pitching": 3.0,
+    "fielding": 4.0,
+    "running": 3.5
+  },
+  {
+    "name": "Bob",
+    "isNativePitcher": false,
+
+    "number": 42,
+    "batting": 3.0,
+    "pitching": 2.5,
+    "fielding": 3.5,
+    "running": 4.0
+  },
+  {
+    "name": "Charlie",
+    "isNativePitcher": false,
+
+    "batting": 4.5,
+    "pitching": 3.5,
+    "fielding": 2.5,
+    "running": 3.0
+  },
+  {
+    "name": "Diana",
+    "isNativePitcher": false,
+
+    "batting": 3.5,
+    "pitching": 4.0,
+    "fielding": 3.0,
+    "running": 2.5
+  },
+  {
+    "name": "Eve",
+    "isNativePitcher": true,
+
+    "batting": 2.0,
+    "pitching": 4.5,
+    "fielding": 3.5,
+    "running": 3.0
+  }
+]
