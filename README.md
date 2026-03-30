@@ -17,6 +17,8 @@ wishes:
 - save/load teams and players from files
 - irc/discord bot integration
 
+hopefully we'll be able to get this chugging along soon enough to be able to play eldritch abominations and add super spooky stats
+
 Example Output:
 ```
 Hit ball - Out!
